@@ -1,0 +1,19 @@
+{
+    "challenges": [
+        {
+            "challenge": "Desenvolva um protótipo de interface natural para uma casa inteligente que permita aos usuários controlar dispositivos domésticos por meio de gestos, voz e toque. Considere diferentes perfis de usuários, como idosos e pessoas com deficiência, e avalie a usabilidade e acessibilidade do sistema.",
+            "objective": "Promover a inovação em interfaces naturais e a inclusão digital, garantindo que a tecnologia seja acessível a todos os públicos.",
+            "deliverable": "Protótipo funcional da interface, relatório de análise de usabilidade e acessibilidade, e apresentação dos resultados."
+        },
+        {
+            "challenge": "Realize uma etnografia em um posto de gasolina para entender o fluxo de trabalho dos frentistas e do gerente. Com base nas observações, proponha um sistema computacional que melhore a eficiência operacional e a experiência do usuário em diferentes contextos de uso.",
+            "objective": "Aprimorar a compreensão do contexto de uso real e aplicar métodos de design centrado no usuário para resolver problemas práticos.",
+            "deliverable": "Relatório de etnografia detalhado, proposta do sistema computacional com justificativas, e protótipo inicial do sistema."
+        },
+        {
+            "challenge": "Crie uma aplicação para smartphone que utilize a internet das coisas (IoT) para monitorar e gerenciar o consumo de energia em residências. A aplicação deve permitir ao usuário visualizar dados em tempo real, receber alertas e sugerir formas de economia de energia com base em padrões de comportamento.",
+            "objective": "Incentivar o uso consciente de energia e a sustentabilidade por meio de tecnologia, promovendo a educação ambiental e a eficiência energética.",
+            "deliverable": "Aplicação funcional para smartphone, relatório de análise de dados e sugestões de economia de energia, e apresentação do projeto."
+        }
+    ]
+}

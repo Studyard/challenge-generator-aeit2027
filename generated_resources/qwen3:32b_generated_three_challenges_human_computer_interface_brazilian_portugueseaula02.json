@@ -1,0 +1,19 @@
+{
+    "challenges": [
+        {
+            "challenge": "Desenvolva um protótipo de interface para um aplicativo de saúde mental que siga os princípios do Design Centrado no Usuário. O protótipo deve incluir pelo menos três funcionalidades que promovam o bem-estar emocional do usuário e demonstrar como o envolvimento ativo do usuário durante o processo de design influenciou as escolhas feitas.",
+            "objective": "Aplicar os conceitos de Design Centrado no Usuário na criação de uma solução para saúde mental, considerando as necessidades e expectativas dos usuários finais.",
+            "deliverable": "Protótipo da interface (pode ser em papel ou digital) acompanhado de um relatório de no máximo 3 páginas explicando as decisões de design com base no envolvimento do usuário."
+        },
+        {
+            "challenge": "Realize uma análise crítica de um aplicativo existente de sua escolha, identificando quais princípios do Design Centrado no Usuário foram bem aplicados e quais falharam. Proponha melhorias para o aplicativo com base nessa análise.",
+            "objective": "Avaliar a aplicação dos princípios do Design Centrado no Usuário em um produto real e propor melhorias com base em uma análise crítica.",
+            "deliverable": "Relatório de análise crítica de no máximo 4 páginas, contendo a descrição do aplicativo, a análise dos princípios de design e as propostas de melhorias."
+        },
+        {
+            "challenge": "Crie um roteiro para uma entrevista com usuários finais de um sistema de gerenciamento de tarefas, com o objetivo de coletar informações para o desenvolvimento de um novo recurso. O roteiro deve incluir perguntas abertas e fechadas, além de instruções para a coleta de feedback sobre o protótipo do novo recurso.",
+            "objective": "Desenvolver habilidades de coleta de requisitos e feedback de usuários, aplicando técnicas de Design Centrado no Usuário.",
+            "deliverable": "Roteiro da entrevista com usuários, contendo no mínimo 10 perguntas e instruções para a coleta de feedback, em formato de documento de no máximo 2 páginas."
+        }
+    ]
+}

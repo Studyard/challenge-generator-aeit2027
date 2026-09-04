@@ -1,0 +1,19 @@
+{
+    "challenges": [
+        {
+            "challenge": "Desenvolva um protótipo de interface para um aplicativo de lembretes que priorize a acessibilidade, considerando usuários com deficiência visual. O protótipo deve incluir funcionalidades como leitura de voz, contraste alto e navegação por teclado.",
+            "objective": "Praticar a criação de interfaces acessíveis e considerar diferentes necessidades dos usuários.",
+            "deliverable": "Protótipo em papel ou digital com descrição das funcionalidades acessíveis implementadas."
+        },
+        {
+            "challenge": "Crie uma solução de design para um sistema de transporte público que reduza o tempo de espera dos passageiros em estações de metrô. Considere diferentes cenários, como horários de pico e baixa demanda.",
+            "objective": "Desenvolver habilidades de análise de problemas reais e propor soluções inovadoras com base em necessidades dos usuários.",
+            "deliverable": "Relatório com análise do problema, proposta de solução e justificativa das escolhas de design."
+        },
+        {
+            "challenge": "Elabore um questionário de usabilidade para avaliar uma interface de um site de compras online. O questionário deve abordar critérios como eficiência, eficácia e satisfação do usuário.",
+            "objective": "Aprender a criar instrumentos de avaliação de usabilidade e compreender os critérios que medem a qualidade de uma interface.",
+            "deliverable": "Questionário de usabilidade com instruções de aplicação e exemplo de análise de resultados."
+        }
+    ]
+}
